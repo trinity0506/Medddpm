@@ -1,0 +1,15 @@
+# 忽略所有医学数据集和缓存
+*.nii
+*.nii.gz
+*.mha
+*.npy
+*.npz
+
+# 忽略所有扩散模型、VoxelMorph 权重及输出
+*.pt
+*.pth
+*.ckpt
+results_baseline/
+exports_baseline_resample_clamp1000_login/
+runs/
+__pycache__/

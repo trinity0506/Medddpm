@@ -1,0 +1,19 @@
+*.egg-info/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+scripts/logs/
+
+# 大型影像数据（IXI/BraTS 等）；本地路径见各脚本默认或 CLI
+dataset/
+
+# 权重单文件常 >100MB（GitHub 限制）；请本地放置或 Git LFS，见 checkpoints/pipeline/README.md
+checkpoints/pipeline/*.pt
+
+# 训练日志 / 本机调试
+.logs/
+*.log
+.cursor/
+
+# 本地 Claude / IDE 权限配置（可能含本机路径）
+.claude/
